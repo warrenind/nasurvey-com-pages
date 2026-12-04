@@ -1,0 +1,30 @@
+{
+  "title": "551710 Brunson Plug Target Set (.010/.015/.025) 0.250\"",
+  "model": "551710",
+  "brand": "Brunson",
+  "category": "Targets",
+  "categories": [
+    "Targets",
+    "Optical tooling"
+  ],
+  "images": [
+    "551710-551715-551725--brunson-plug-target-set.jpg"
+  ],
+  "summary": "Brunson plug targets, 0.250\" shank. Photo/filename identifies smallest/middle/biggest spacing variants; confirm exact mapping before splitting into separate SKUs.",
+  "specs": [
+    "Brand: Brunson",
+    "Shank diameter: 0.250\"",
+    "Includes/related NASS numbers: 551710, 551715, 551725",
+    "Other numbers: 717-10-250, 717-15-250, 717-25-250, BRUN71725-250, BRUN717-10-250, K69551, BRUN-717-15-250",
+    "551710: end view .010\" (Peachtree)",
+    "551715: Peachtree row malformed; filename suggests middle spacing / .015\"? verify",
+    "551725: .025\" (Peachtree)",
+    "Needs verification: exact spacing-to-part mapping and whether to split into separate products"
+  ],
+  "related": [],
+  "id": "551710-brunson-plug-target-set",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}

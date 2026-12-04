@@ -1,0 +1,28 @@
+{
+  "title": "340270 Leica GEV270 Power Supply",
+  "model": "340270",
+  "brand": "Leica",
+  "category": "Field supplies",
+  "categories": [
+    "Field supplies"
+  ],
+  "images": [
+    "340270--leica-gev270-power-supply.jpg"
+  ],
+  "summary": "Leica GEV270 power supply unit, 120VAC to 12VDC, 5-pin LEMO.",
+  "specs": [
+    "Brand: Leica Geosystems",
+    "Model: GEV270",
+    "Input: 120VAC",
+    "Output: 12VDC (pin 1 13.2V, pin 3 RTN, pins 2/4/5 NC - label)",
+    "Connector: female 5-pin LEMO",
+    "Article: 807696",
+    "Serial on label: 2441009368 (label reference only)"
+  ],
+  "related": [],
+  "id": "340270",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}

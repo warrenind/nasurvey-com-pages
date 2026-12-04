@@ -1,0 +1,28 @@
+{
+  "title": "ProShot R8 Laser Receiver/Detector",
+  "model": "R8-PROSHOT",
+  "brand": "ProShot",
+  "category": "Lasers",
+  "categories": [
+    "Lasers",
+    "Field supplies"
+  ],
+  "images": [
+    "proshot-r8--laser-receiver-detector-front.jpg",
+    "proshot-r8--laser-receiver-detector-back.jpg"
+  ],
+  "summary": "ProShot R8 laser receiver/detector.",
+  "specs": [
+    "Brand: ProShot",
+    "Model: R8",
+    "Type: laser receiver/detector",
+    "Serial on label: 1914 (label reference only)",
+    "NASS item number: needs confirmation"
+  ],
+  "related": [],
+  "id": "proshot-r8",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}

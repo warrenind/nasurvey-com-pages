@@ -1,0 +1,24 @@
+{
+  "title": "5/8-11 Adapter/Accessory (Needs Identification)",
+  "model": "5-8-11-THING",
+  "brand": "",
+  "category": "Field supplies",
+  "categories": [
+    "Field supplies",
+    "Optical tooling"
+  ],
+  "images": [
+    "5-8-11--accessory-needs-identification.jpg"
+  ],
+  "summary": "5/8-11 threaded accessory; identification needed.",
+  "specs": [
+    "Thread: 5/8-11",
+    "Needs verification: exact item type and NASS number"
+  ],
+  "related": [],
+  "id": "5-8-11-thing",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}

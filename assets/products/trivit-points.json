@@ -1,0 +1,24 @@
+{
+  "title": "Trivet Points",
+  "model": "TRIVIT-POINTS",
+  "brand": "",
+  "category": "Field supplies",
+  "categories": [
+    "Field supplies",
+    "Optical tooling"
+  ],
+  "images": [
+    "trivit-points--field-supply.jpg"
+  ],
+  "summary": "Trivet points.",
+  "specs": [
+    "Type: trivet points",
+    "NASS item number: needs confirmation"
+  ],
+  "related": [],
+  "id": "trivit-points",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}
