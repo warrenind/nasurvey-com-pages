@@ -1,0 +1,24 @@
+{
+  "title": "Miscellaneous Laser Targets",
+  "model": "MISC-LASER-TARGETS",
+  "brand": "",
+  "category": "Lasers",
+  "categories": [
+    "Lasers",
+    "Targets"
+  ],
+  "images": [
+    "misc-laser-targets--assorted.jpg"
+  ],
+  "summary": "Assorted miscellaneous laser targets.",
+  "specs": [
+    "Type: assorted laser targets",
+    "NASS item number: needs confirmation; consider splitting into individual products"
+  ],
+  "related": [],
+  "id": "misc-laser-targets",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}

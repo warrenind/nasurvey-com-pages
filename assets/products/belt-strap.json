@@ -1,0 +1,23 @@
+{
+  "title": "Belt Strap",
+  "model": "BELT-STRAP",
+  "brand": "",
+  "category": "Field supplies",
+  "categories": [
+    "Field supplies"
+  ],
+  "images": [
+    "belt-strap--field-supply.jpg"
+  ],
+  "summary": "Belt strap.",
+  "specs": [
+    "Type: belt strap",
+    "NASS item number: needs confirmation"
+  ],
+  "related": [],
+  "id": "belt-strap",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}

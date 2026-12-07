@@ -1,0 +1,26 @@
+{
+  "title": "180539 Topcon BC-G1C Battery Charger",
+  "model": "180539",
+  "brand": "Topcon",
+  "category": "Field supplies",
+  "categories": [
+    "Field supplies"
+  ],
+  "images": [
+    "180539--topcon-bc-g1c-battery-charger.jpg",
+    "180539--topcon-bc-g1c-battery-charger-closeup.jpg"
+  ],
+  "summary": "Topcon BC-G1C battery charger.",
+  "specs": [
+    "Brand: Topcon",
+    "Model: BC-G1C",
+    "Output: 11.5V (label); Peachtree lists 230V - verify voltage/variant",
+    "Other numbers: 710041200 / SZRMCC"
+  ],
+  "related": [],
+  "id": "180539",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}

@@ -1,0 +1,26 @@
+{
+  "title": "ProShot RC-1 Remote Control",
+  "model": "RC-1-PROSHOT",
+  "brand": "ProShot",
+  "category": "Lasers",
+  "categories": [
+    "Lasers",
+    "Field supplies"
+  ],
+  "images": [
+    "proshot-rc1--remote-control.jpg"
+  ],
+  "summary": "ProShot RC-1 remote control.",
+  "specs": [
+    "Brand: ProShot",
+    "Model: RC-1",
+    "Type: remote control",
+    "NASS item number: needs confirmation"
+  ],
+  "related": [],
+  "id": "proshot-rc1",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}
