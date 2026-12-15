@@ -1,0 +1,23 @@
+{
+  "title": "SC6 Item (Needs Identification)",
+  "model": "SC6",
+  "brand": "",
+  "category": "Field supplies",
+  "categories": [
+    "Field supplies"
+  ],
+  "images": [
+    "sc6--needs-identification.jpg"
+  ],
+  "summary": "Item SC6; identification needed.",
+  "specs": [
+    "Part/label: SC6",
+    "Needs verification: brand, description, category"
+  ],
+  "related": [],
+  "id": "sc6",
+  "status": "available",
+  "accessories": [],
+  "condition": "",
+  "availability": ""
+}
